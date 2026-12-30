@@ -6,8 +6,8 @@ I'm also a founding member of the [Webmaster Backup Alliance](https://webmasterb
 
 ### 📷 Latest Photo
 <!-- photo starts -->
-<a href="https://photos.mwender.com/post/great-shot/"><img src="https://photos.mwender.com/app/uploads/2026/12/img_1005-800x600.jpeg" alt="Great Shot" width="400" height="300" /></a>
-<p><a href="https://photos.mwender.com/post/great-shot/">Great Shot – 12/27/2026</a></p>
+<a href="https://photos.mwender.com/post/theyre-back/"><img src="https://photos.mwender.com/app/uploads/2026/12/img_1031-800x600.jpeg" alt="They’re Back!" width="400" height="300" /></a>
+<p><a href="https://photos.mwender.com/post/theyre-back/">They’re Back! – 12/30/2026</a></p>
 <!-- photo ends -->
 
 </td><td valign="top" width="50%">
